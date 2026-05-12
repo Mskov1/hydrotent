@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ht-bg-page: #F4F5F0;
+  --ht-bg-surface: #FFFFFF;
+  --ht-bg-secondary: #E8EAE3;
+  --ht-text-primary: #132A1B;
+  --ht-text-secondary: #5C6B61;
+  --ht-text-tertiary: #8A998E;
+  --ht-brand-primary: #2D5A3C;
+  --ht-brand-secondary: #A3B89E;
+  --ht-brand-accent: #D4FF1E;
+  --ht-harvest: #FF6B35;
+  --ht-water: #4A90E2;
+  --ht-error: #D33F49;
+  --ht-nutrition: #8D6B94;
+}
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--ht-bg-page);
+  color: var(--ht-text-primary);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Outfit', sans-serif;
+}
+
+code, .font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+@layer base {
+  :root {
+    --background: 80 7% 95%;
+    --foreground: 144 40% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 144 40% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 144 40% 12%;
+    --primary: 150 33% 27%;
+    --primary-foreground: 80 7% 95%;
+    --secondary: 100 14% 90%;
+    --secondary-foreground: 144 40% 12%;
+    --muted: 100 14% 90%;
+    --muted-foreground: 140 12% 47%;
+    --accent: 72 100% 56%;
+    --accent-foreground: 144 40% 12%;
+    --destructive: 354 62% 54%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 100 14% 88%;
+    --input: 100 14% 88%;
+    --ring: 150 33% 27%;
+    --radius: 1.5rem;
+    --chart-1: 20 70% 60%;
+    --chart-2: 150 33% 27%;
+    --chart-3: 213 52% 59%;
+    --chart-4: 283 18% 50%;
+    --chart-5: 72 100% 56%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer base {
+  [data-debug-wrapper="true"] {
+    display: contents !important;
+  }
+  [data-debug-wrapper="true"] > * {
+    margin-left: inherit; margin-right: inherit;
+    margin-top: inherit; margin-bottom: inherit;
+    padding-left: inherit; padding-right: inherit;
+    padding-top: inherit; padding-bottom: inherit;
+    column-gap: inherit; row-gap: inherit; gap: inherit;
+    border-left-width: inherit; border-right-width: inherit;
+    border-top-width: inherit; border-bottom-width: inherit;
+    border-left-style: inherit; border-right-style: inherit;
+    border-top-style: inherit; border-bottom-style: inherit;
+    border-left-color: inherit; border-right-color: inherit;
+    border-top-color: inherit; border-bottom-color: inherit;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--ht-bg-secondary); border-radius: 3px; }
+::-webkit-scrollbar-thumb { background: var(--ht-brand-secondary); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--ht-brand-primary); }
+
+/* Water tube animation */
+@keyframes waterFill {
+  from { height: 0; }
+}
+
+/* Pulse for notifications */
+@keyframes notifPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+}
+
+.notif-pulse {
+  animation: notifPulse 2s ease-in-out infinite;
+}

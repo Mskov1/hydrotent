@@ -1,0 +1,43 @@
+{
+  "plants": [
+    {
+      "id": "b8e367d1-fd90-4187-ba98-e8bbf7e102dd",
+      "catalog_id": "strawberry",
+      "name": "Strawberry",
+      "nickname": "Strawberry",
+      "days_to_harvest": 60,
+      "category": "Fruits",
+      "image": "https://images.pexels.com/photos/16678046/pexels-photo-16678046.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&fit=crop",
+      "planted_at": "2026-05-12T09:39:36.886347+00:00",
+      "status": "growing"
+    },
+    {
+      "id": "8b53a3a5-a9ab-4f1d-bf41-37ca8c5f7d6c",
+      "catalog_id": "strawberry",
+      "name": "Strawberry",
+      "nickname": "Strawberry",
+      "days_to_harvest": 60,
+      "category": "Fruits",
+      "image": "https://images.pexels.com/photos/16678046/pexels-photo-16678046.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&fit=crop",
+      "planted_at": "2026-05-12T09:55:49.985347+00:00",
+      "status": "growing"
+    }
+  ],
+  "tent_status": {
+    "temperature": 22.7,
+    "humidity": 64.3,
+    "water_level": 67.0,
+    "nutrient_level": 60.0,
+    "ph_level": 6.25,
+    "light_on": true,
+    "fan_on": true,
+    "ph_pump_level": 3,
+    "ec_level": 1.77,
+    "light_lux": 638,
+    "water_flow": 1.18
+  },
+  "notifications": [],
+  "community_feed": [],
+  "ai_chats": [],
+  "tutorials": []
+}
